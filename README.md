@@ -30,7 +30,7 @@ Trainer app remake with Flutter and Firebase.
 
 1. **Clone and install dependencies:**
    ```powershell
-   git clone <repo-url>
+   git clone https://github.com/Ahmed023-code/Momentum-360.git
    cd Momentum-360
    cd apps/momentum360
    flutter pub get
