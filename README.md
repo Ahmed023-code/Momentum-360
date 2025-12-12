@@ -23,6 +23,8 @@ Trainer app remake with Flutter and Firebase.
 - Node.js (v24+)
 - Firebase CLI
 - Java JDK (for Android development)
+- Xcode (for iOS development - macOS only)
+- Visual Studio with C++ workload (for Windows desktop development)
 
 ### Setup
 
@@ -41,6 +43,12 @@ Trainer app remake with Flutter and Firebase.
    
    # Android (requires emulator or device)
    flutter run -d android
+   
+   # iOS (requires macOS + Xcode, and iOS Simulator or device)
+   flutter run -d ios
+   
+   # Windows (requires Visual Studio with C++ workload)
+   flutter run -d windows
    ```
 
 3. **Firebase setup:**
