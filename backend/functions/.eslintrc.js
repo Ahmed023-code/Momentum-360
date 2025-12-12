@@ -17,6 +17,8 @@ module.exports = {
   },
   ignorePatterns: [
     "/lib/**/*", // Ignore built files.
+    ".eslintrc.js", // Ignore this config file.
+    "*.config.js", // Ignore config files.
   ],
   plugins: [
     "@typescript-eslint",

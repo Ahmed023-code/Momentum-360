@@ -9,32 +9,20 @@ import 'package:flutter/foundation.dart'
 class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
     if (kIsWeb) {
-      throw UnsupportedError(
-        'DefaultFirebaseOptions have not been configured for web - '
-        'you can reconfigure this by running the FlutterFire CLI again.',
-      );
+      return web;
     }
     switch (defaultTargetPlatform) {
       case TargetPlatform.android:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for android - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return android;
       case TargetPlatform.iOS:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for ios - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return ios;
       case TargetPlatform.macOS:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for macos - '
           'you can reconfigure this by running the FlutterFire CLI again.',
         );
       case TargetPlatform.windows:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for windows - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return windows;
       case TargetPlatform.linux:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for linux - '
@@ -46,5 +34,41 @@ class DefaultFirebaseOptions {
         );
     }
   }
-}
 
+  static const FirebaseOptions web = FirebaseOptions(
+    apiKey: 'AIzaSyB5Ooum56SJX264i0YXRFE48QKhZjkAaik',
+    appId: '1:963006674262:web:5d1a880b330ab4057292f7',
+    messagingSenderId: '963006674262',
+    projectId: 'momentum360-dev-6358',
+    authDomain: 'momentum360-dev-6358.firebaseapp.com',
+    storageBucket: 'momentum360-dev-6358.firebasestorage.app',
+  );
+
+  static const FirebaseOptions ios = FirebaseOptions(
+    apiKey: 'AIzaSyBCV3O7P9Onc-jJnlSU_mU5Q81fbQYInO4',
+    appId: '1:963006674262:ios:788817b0779232177292f7',
+    messagingSenderId: '963006674262',
+    projectId: 'momentum360-dev-6358',
+    storageBucket: 'momentum360-dev-6358.firebasestorage.app',
+    iosClientId: '963006674262-5bmnl6a84ea46mbkp5omt675s9dqfanv.apps.googleusercontent.com',
+    iosBundleId: 'com.momentum360.momentum360',
+  );
+
+  static const FirebaseOptions android = FirebaseOptions(
+    apiKey: 'AIzaSyBzJXFIkuCFIzJYj_6TIjAJ3JB_-sVK3is',
+    appId: '1:963006674262:android:8d72132501ceb5137292f7',
+    messagingSenderId: '963006674262',
+    projectId: 'momentum360-dev-6358',
+    storageBucket: 'momentum360-dev-6358.firebasestorage.app',
+  );
+
+  static const FirebaseOptions windows = FirebaseOptions(
+    apiKey: 'AIzaSyB5Ooum56SJX264i0YXRFE48QKhZjkAaik',
+    appId: '1:963006674262:web:33597ab72a1accb17292f7',
+    messagingSenderId: '963006674262',
+    projectId: 'momentum360-dev-6358',
+    authDomain: 'momentum360-dev-6358.firebaseapp.com',
+    storageBucket: 'momentum360-dev-6358.firebasestorage.app',
+  );
+
+}

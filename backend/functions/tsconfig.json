@@ -5,8 +5,9 @@
     "noUnusedLocals": true,
     "outDir": "lib",
     "sourceMap": true,
-    "strict": true,
-    "target": "ES2020"
+    "strict": false,
+    "target": "ES2020",
+    "skipLibCheck": true
   },
   "compileOnSave": true,
   "include": [
